@@ -11,7 +11,7 @@ class StackedTitle extends StatelessWidget {
   });
 
   final String mainText;
-  final String secondaryText;
+  final String? secondaryText;
 
   final TextStyle? mainStyle;
   final TextStyle? secondaryStyle;
@@ -30,14 +30,18 @@ class StackedTitle extends StatelessWidget {
                 height: null,
                 fontWeight: FontWeight.bold,
               ),
+          maxLines: 1,
+          overflow: TextOverflow.ellipsis,
         ),
-        Text(
-          secondaryText,
+        if (secondaryText != null) Text(
+          secondaryText!,
           style: secondaryStyle ??
               GoogleFonts.inter(
                 fontSize: 16,
                 height: null
               ),
+          maxLines: 1,
+          overflow: TextOverflow.ellipsis,
         ),
       ],
     );

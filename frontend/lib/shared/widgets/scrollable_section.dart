@@ -7,21 +7,25 @@ class ScrollableSection extends StatelessWidget {
     required this.title,
     required this.buttonText,
     required this.display,
+    this.cardWidth,
     this.titleStyle,
     this.buttonStyle,
   });
 
   final String title;
   final String buttonText;
+  final List<Widget> display;
+
+  final double? cardWidth;
+
   final TextStyle? titleStyle;
   final TextStyle? buttonStyle;
-  final List<Widget> display;
 
   static const double _horizontalPadding = 22.0;
 
   @override
   Widget build(BuildContext context) {
-    final screenWidth = MediaQuery.of(context).size.width;
+    final defaultWidth = MediaQuery.of(context).size.width * 0.82;
 
     return Column(
       spacing: 9,
@@ -64,7 +68,7 @@ class ScrollableSection extends StatelessWidget {
             separatorBuilder: (_, _) => const SizedBox(width: 12),
             itemBuilder: (context, index) {
               return SizedBox(
-                width: MediaQuery.of(context).size.width * 0.82,
+                width:  cardWidth ?? defaultWidth,
                 child: display[index]
               );
             },
