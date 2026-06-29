@@ -13,13 +13,6 @@ class CommentSection extends StatelessWidget {
       spacing: 15,
       children: [
         Padding(
-          padding: EdgeInsets.only(left: 22, top: 15, right: 22),
-          child: Text(
-            'Comentarios Recientes',
-            style: GoogleFonts.inter(fontSize: 24, fontWeight: FontWeight.w600),
-          ),
-        ),
-        Padding(
           padding: EdgeInsets.symmetric(horizontal: 22),
           child: SizedBox(
             height: 82,
