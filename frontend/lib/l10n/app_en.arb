@@ -1,3 +1,18 @@
 {
-    "appTitle": "PortaGrid"
+    "appTitle": "PortaGrid",
+    "welcomeUser": "Hola, {name}",
+    "@welcomeUser": {
+        "placeholders": {
+            "name": {}
+        }
+    },
+    "welcomeSubtitle": "Tu workspace está listo",
+    "scrollableProjectSection": "Mis Proyectos",
+    "scrollableButtonSection": "Ver todo",
+    "scrollableGallerySection": "Mis Galerías",
+    "mediaButtonTitle": "Archivo Global",
+    "mediaButtonSubtitle": "Todos tus archivos",
+    "personalGalleryTitle": "Galería de Perfil",
+    "personalGallerySubtitle": "Tu galería personal",
+    "commentSectionTitle": "Comentatios Recientes"
 }

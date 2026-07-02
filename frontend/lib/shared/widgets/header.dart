@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
+import 'package:frontend/constants/app_images.dart';
 import 'package:google_fonts/google_fonts.dart';
+import '../../l10n/app_localizations.dart';
 
 class Header extends StatelessWidget {
   const Header({super.key});
@@ -28,14 +30,14 @@ class Header extends StatelessWidget {
         mainAxisAlignment: MainAxisAlignment.spaceBetween,
         children: [
           Text(
-            'PORTAGRID',
+            AppLocalizations.of(context)!.appTitle.toUpperCase(),
             style: GoogleFonts.inter(
               fontSize: 24,
               fontWeight: FontWeight.w900,
               color:Theme.of(context).colorScheme.primary,
             ),
           ),
-          CircleAvatar(radius: 20, backgroundImage: NetworkImage('https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_960_720.png'),),
+          CircleAvatar(radius: 20, backgroundImage: NetworkImage(AppImages.defaultUserProfilePicture),),
         ],
       ),
       ),
