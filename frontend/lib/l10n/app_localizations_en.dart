@@ -42,4 +42,26 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get commentSectionTitle => 'Comentatios Recientes';
+
+  @override
+  String get projectSectionTitle => 'Mis Proyectos';
+
+  @override
+  String projectSectionGalleryNumber(Object number) {
+    return '$number proyectos activos';
+  }
+
+  @override
+  String get gallerySectionTitle => 'Mis Galerías';
+
+  @override
+  String gallerySectionGalleryNumber(Object number) {
+    return '$number galerías activas';
+  }
+
+  @override
+  String get newProject => 'Nuevo proyecto';
+
+  @override
+  String get newGallery => 'Nueva galería';
 }

@@ -28,7 +28,7 @@ class StackedTitle extends StatelessWidget {
               GoogleFonts.inter(
                 fontSize: 24,
                 height: null,
-                fontWeight: FontWeight.bold,
+                fontWeight: FontWeight.w600,
               ),
           maxLines: 1,
           overflow: TextOverflow.ellipsis,

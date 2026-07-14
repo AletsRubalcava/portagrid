@@ -158,6 +158,42 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Comentatios Recientes'**
   String get commentSectionTitle;
+
+  /// No description provided for @projectSectionTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Mis Proyectos'**
+  String get projectSectionTitle;
+
+  /// No description provided for @projectSectionGalleryNumber.
+  ///
+  /// In en, this message translates to:
+  /// **'{number} proyectos activos'**
+  String projectSectionGalleryNumber(Object number);
+
+  /// No description provided for @gallerySectionTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Mis Galerías'**
+  String get gallerySectionTitle;
+
+  /// No description provided for @gallerySectionGalleryNumber.
+  ///
+  /// In en, this message translates to:
+  /// **'{number} galerías activas'**
+  String gallerySectionGalleryNumber(Object number);
+
+  /// No description provided for @newProject.
+  ///
+  /// In en, this message translates to:
+  /// **'Nuevo proyecto'**
+  String get newProject;
+
+  /// No description provided for @newGallery.
+  ///
+  /// In en, this message translates to:
+  /// **'Nueva galería'**
+  String get newGallery;
 }
 
 class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> {

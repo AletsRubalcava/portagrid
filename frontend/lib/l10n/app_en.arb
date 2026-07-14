@@ -14,5 +14,21 @@
     "mediaButtonSubtitle": "Todos tus archivos",
     "personalGalleryTitle": "Galería de Perfil",
     "personalGallerySubtitle": "Tu galería personal",
-    "commentSectionTitle": "Comentatios Recientes"
+    "commentSectionTitle": "Comentatios Recientes",
+    "projectSectionTitle": "Mis Proyectos",
+    "projectSectionGalleryNumber": "{number} proyectos activos",
+    "@projectSectionGalleryNumber": {
+        "placeholders": {
+            "number": {}
+        }
+    },
+    "gallerySectionTitle": "Mis Galerías",
+    "gallerySectionGalleryNumber": "{number} galerías activas",
+    "@gallerySectionGalleryNumber": {
+        "placeholders": {
+            "number": {}
+        }
+    },
+    "newProject": "Nuevo proyecto",
+    "newGallery": "Nueva galería"
 }
